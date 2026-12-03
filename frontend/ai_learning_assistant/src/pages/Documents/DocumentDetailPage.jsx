@@ -10,6 +10,7 @@ import Tabs from '../../componenets/common/Tabs';
 import { BASE_URL } from '../../utilis/apiPaths';
 import ChatInterface from '../../componenets/chat/ChatInterface';
 import AIActions from '../../componenets/ai/AIActions';
+import FlashcardManager from '../../componenets/flashcards/FlashcardManager';
 
 const DocumentDetailPage = () => {
   const { id } = useParams();
@@ -90,7 +91,9 @@ const DocumentDetailPage = () => {
       <AIActions />
     );
   }
-  const renderFlashcards = () => 'Flashcards coming soon';
+  const renderFlashcards = () => {
+    return <FlashcardManager documentId={id} />
+  };
   const renderQuizzesTab = () => 'Quizzes coming soon';
 
   const tabs = [
