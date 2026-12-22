@@ -11,6 +11,7 @@ import { BASE_URL } from '../../utilis/apiPaths';
 import ChatInterface from '../../componenets/chat/ChatInterface';
 import AIActions from '../../componenets/ai/AIActions';
 import FlashcardManager from '../../componenets/flashcards/FlashcardManager';
+import QuizManager from '../../componenets/quizzes/QuizManager';
 
 const DocumentDetailPage = () => {
   const { id } = useParams();
@@ -94,7 +95,9 @@ const DocumentDetailPage = () => {
   const renderFlashcards = () => {
     return <FlashcardManager documentId={id} />
   };
-  const renderQuizzesTab = () => 'Quizzes coming soon';
+  const renderQuizzesTab = () => {
+    return <QuizManager documentId={id} />
+  };
 
   const tabs = [
     { id: 'content', label: 'Content', content: renderContent },
