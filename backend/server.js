@@ -4,8 +4,6 @@ dotenv.config()
 import express from 'express'
 import cors from 'cors'
 import path from 'path'
-import { connect } from 'http2'
-import { error } from 'console'
 import { fileURLToPath } from 'url'
 import connectDB from './config/db.js'
 import errorHandler from './middleware/errorHandler.js'
@@ -23,8 +21,7 @@ const __dirname = path.dirname(__filename)
 //initialize express app
 const app = express()
 
-//connect to MongoDB
-connectDB()
+await connectDB()
 
 //middleware
 app.use(
@@ -62,9 +59,17 @@ app.use((reg, res) => {
 })
 
 //start server
-const PORT = process.env.PORT || 8000
-app.listen(PORT, () => {
-    console.log(`Server running on port ${process.env.NODE_ENV} mode on port ${PORT}`)
+const PORT = process.env.PORT || 5000
+const server = app.listen(PORT, () => {
+    console.log(`Server running in ${process.env.NODE_ENV} mode on port ${PORT}`)
+})
+
+server.on('error', (err) => {
+    if (err.code === 'EADDRINUSE') {
+        console.error(`Port ${PORT} is already in use. Stop the other process or set a different PORT in .env`)
+        process.exit(1)
+    }
+    throw err
 })
 
 process.on('unhandledRejection', (err) => {

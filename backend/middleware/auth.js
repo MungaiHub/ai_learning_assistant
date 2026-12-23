@@ -14,23 +14,25 @@ export const protect = async (req, res, next) => {
       if (!req.user) {
         return res.status(401).json({
           success: false,
-          error: 'Not authorized, user not found',
+          error: 'Not authorized, user not found',     //Token is genuinely valid, but no matching user in the database
           statusCode: 401,
         })
       }
 
       next()
     } catch (error) {
-      console.error(error)
+      const expired = error.name === 'TokenExpiredError'
       return res.status(401).json({
         success: false,
-        error: 'Not authorized, token invalid',
+        error: expired
+          ? 'Session expired. Please log in again.'
+          : 'Not authorized, token invalid',
         statusCode: 401,
       })
     }
   } else {
     return res.status(401).json({
-      success: false,
+      success: false,                          //No Authorization header, or it doesn't start with Bearer
       error: 'Not authorized, no token',
       statusCode: 401,
     })
