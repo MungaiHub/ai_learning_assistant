@@ -38,7 +38,7 @@ const DocumentCard = ({ document, onDelete }) => {
     >
       <div>
         <div className="flex items-start justify-between gap-3 mb-4">
-          <div className="shrink-0 w-12 h-12 bg-linear-to-br from-emerald-500 to-cyan-500 rounded-xl flex items-center justify-center shadow-lg shadow-emerald-500/25 group-hover:scale-110 transition-transform duration-300">
+          <div className="shrink-0 w-12 h-12 bg-linear-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center shadow-lg shadow-blue-500/25 group-hover:scale-110 transition-transform duration-300">
             <FileText className="w-6 h-6 text-white" strokeWidth={2} />
           </div>
           <button
@@ -67,9 +67,9 @@ const DocumentCard = ({ document, onDelete }) => {
               </div>
             )}
             {document.quizCount !== undefined && (
-              <div className="flex items-center gap-1.5 px-2.5 py-1.5 bg-emerald-50 rounded-lg">
-                <BrainCircuit className="w-3.5 h-3.5 text-emerald-600" strokeWidth={1.5} />
-                <span className="text-xs font-semibold text-emerald-700">{document.quizCount}</span>
+              <div className="flex items-center gap-1.5 px-2.5 py-1.5 bg-blue-50 rounded-lg">
+                <BrainCircuit className="w-3.5 h-3.5 text-blue-600" strokeWidth={1.5} />
+                <span className="text-xs font-semibold text-blue-700">{document.quizCount}</span>
               </div>
             )}
           </div>
@@ -83,7 +83,7 @@ const DocumentCard = ({ document, onDelete }) => {
         </div>
       </div>
 
-      <div className="absolute inset-0 rounded-2xl bg-linear-to-br from-emerald-500/0 to-teal-500/0 group-hover:from-emerald-500/5 group-hover:to-teal-500/5 transition-all duration-300 pointer-events-none" />
+      <div className="absolute inset-0 rounded-2xl bg-linear-to-br from-blue-500/0 to-blue-600/0 group-hover:from-blue-500/5 group-hover:to-blue-600/5 transition-all duration-300 pointer-events-none" />
     </div>
   );
 };

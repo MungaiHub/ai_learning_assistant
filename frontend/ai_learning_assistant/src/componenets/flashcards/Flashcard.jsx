@@ -61,7 +61,7 @@ const Flashcard = ({ flashcard, onToggleStar }) => {
         </div>
 
         <div
-          className="absolute inset-0 flex h-full w-full flex-col justify-between rounded-2xl border-2 border-emerald-400/60 bg-linear-to-br from-emerald-500 to-teal-500 p-8 shadow-xl shadow-emerald-500/30"
+          className="absolute inset-0 flex h-full w-full flex-col justify-between rounded-2xl border-2 border-blue-400/60 bg-linear-to-br from-blue-500 to-blue-600 p-8 shadow-xl shadow-blue-500/30"
           style={{
             backfaceVisibility: 'hidden',
             WebkitBackfaceVisibility: 'hidden',

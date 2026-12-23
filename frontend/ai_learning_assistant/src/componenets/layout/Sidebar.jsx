@@ -1,6 +1,6 @@
 import {NavLink, useNavigate} from 'react-router-dom'
 import {useAuth} from '../../context/AuthContext'
-import {LayoutDashboard, FileText, BookOpen, User, LogOut, X, Brain} from 'lucide-react'
+import {LayoutDashboard, FileText, BookOpen, User, LogOut, X} from 'lucide-react'
 
 const Sidebar = ({isSidebarOpen, toggleSidebar}) => {
 
@@ -31,10 +31,12 @@ const Sidebar = ({isSidebarOpen, toggleSidebar}) => {
         {/*logo and close button for mobile*/}
         <div className="flex items-center justify-between p-5 h-16 border-b border-slate-200/60">
             <div className="flex items-center gap-3">
-                <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-linear-to-br from-emerald-400 to-teal-500 shadow-md shadow-emerald-500/20">
-                <Brain size={20} className="text-white" strokeWidth={2.5} />
-                </div>
-                <h1 className="text-sm md:text-base font-bold text-slate-900 tracking-tight">AI Learning Assistant</h1>
+                <img
+                    src="/images/learnova-icon.png"
+                    alt="Learnova"
+                    className="w-9 h-9 rounded-xl object-cover shadow-md shadow-blue-500/20 shrink-0"
+                />
+                <h1 className="text-sm md:text-base font-bold text-slate-900 tracking-tight">Learnova</h1>
             </div>
             <button
                 onClick={toggleSidebar}
@@ -52,7 +54,7 @@ const Sidebar = ({isSidebarOpen, toggleSidebar}) => {
                     to={link.to}
                     className={({isActive}) => 
                         `group flex items-center gap-3 px-4 py-2.5 text-sm font-semibold rounded-xl transition-all duration-200
-                    ${isActive ? 'bg-linear-to-r from-emerald-500 to-teal-500 text-white shadow-lg shadow-emerald-500/20':
+                    ${isActive ? 'bg-linear-to-r from-blue-500 to-blue-600 text-white shadow-lg shadow-blue-500/20':
                        'text-slate-700 hover:bg-slate-100 hover:text-slate-900' 
                     }`}
                     onClick={toggleSidebar}

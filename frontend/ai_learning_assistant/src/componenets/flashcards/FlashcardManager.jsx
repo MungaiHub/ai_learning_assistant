@@ -221,7 +221,7 @@ const FlashcardManager = ({ documentId }) => {
                             return (
                                 <div
                                     key={set._id}
-                                    className="group relative rounded-2xl border border-slate-200 bg-white/80 p-6 transition-all duration-200 hover:border-emerald-300 hover:shadow-lg hover:shadow-emerald-500/10"
+                                    className="group relative rounded-2xl border border-slate-200 bg-white/80 p-6 transition-all duration-200 hover:border-blue-300 hover:shadow-lg hover:shadow-blue-500/10"
                                 >
                                     <button
                                         type="button"
@@ -236,8 +236,8 @@ const FlashcardManager = ({ documentId }) => {
                                         onClick={() => handleSelectedSet(set)}
                                         className="w-full cursor-pointer text-left"
                                     >
-                                        <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-linear-to-br from-emerald-100 to-teal-100">
-                                            <Brain className="h-6 w-6 text-emerald-600" strokeWidth={2} />
+                                        <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-linear-to-br from-blue-100 to-blue-200">
+                                            <Brain className="h-6 w-6 text-blue-600" strokeWidth={2} />
                                         </div>
                                         <h4 className="mb-1 font-semibold text-slate-900">
                                             {set.documentId?.title || 'Flashcard Set'}
@@ -245,7 +245,7 @@ const FlashcardManager = ({ documentId }) => {
                                         <p className="text-xs font-medium uppercase tracking-wide text-slate-500">
                                             {set.createdAt ? `Created ${moment(set.createdAt).format('MMMM D, YYYY')}` : 'Recently created'}
                                         </p>
-                                        <p className="mt-4 border-t border-slate-100 pt-3 text-sm font-semibold text-emerald-700">
+                                        <p className="mt-4 border-t border-slate-100 pt-3 text-sm font-semibold text-blue-700">
                                             {cards.length} {cards.length === 1 ? 'card' : 'cards'}
                                         </p>
                                     </button>

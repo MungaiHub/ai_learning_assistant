@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import authService from '../../services/authService';
-import { ArrowRight, BrainCircuit, Lock, Mail, User } from 'lucide-react';
+import { ArrowRight, Lock, Mail, User } from 'lucide-react';
 import { toast } from 'react-hot-toast';
 
 const RegisterPage = () => {
@@ -45,9 +45,11 @@ const RegisterPage = () => {
 
           {/* Header Section */}
           <div className='text-center mb-10'>
-            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-linear-to-br from-emerald-400 to-teal-500 shadow-lg shadow-emerald-500/25 mb-6">
-              <BrainCircuit className='w-7 h-7 text-white' strokeWidth={2} size={56} />
-            </div>
+            <img
+              src="/images/learnova-logo.png"
+              alt="Learnova"
+              className="h-24 w-auto mx-auto mb-5 object-contain"
+            />
             <h1 className='text-2xl font-medium text-slate-900 tracking-tight mb-2'>Create an account</h1>
             <p className="text-slate-500 text-sm">Start your AI-Powered learning experience</p>
           </div>
@@ -58,7 +60,7 @@ const RegisterPage = () => {
             <div className='space-y-2'>
               <label className='block text-xs font-semibold text-slate-700 uppercase tracking-wide'>Username</label>
               <div className='relative group'>
-                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'username' ? 'text-emerald-500' : 'text-slate-400'}`}>
+                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'username' ? 'text-blue-500' : 'text-slate-400'}`}>
                   <User className='w-5 h-5' strokeWidth={2} />
                 </div>
                 <input
@@ -68,7 +70,7 @@ const RegisterPage = () => {
                   onFocus={() => setFocusedField('username')}
                   onBlur={() => setFocusedField(null)}
                   placeholder="your_username"
-                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-emerald-500 focus:bg-white focus:shadow-lg focus:shadow-emerald-500/10'
+                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-blue-500 focus:bg-white focus:shadow-lg focus:shadow-blue-500/10'
                   required
                 />
               </div>
@@ -78,7 +80,7 @@ const RegisterPage = () => {
             <div className='space-y-2'>
               <label className='block text-xs font-semibold text-slate-700 uppercase tracking-wide'>Email</label>
               <div className='relative group'>
-                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'email' ? 'text-emerald-500' : 'text-slate-400'}`}>
+                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'email' ? 'text-blue-500' : 'text-slate-400'}`}>
                   <Mail className='w-5 h-5' strokeWidth={2} />
                 </div>
                 <input
@@ -88,7 +90,7 @@ const RegisterPage = () => {
                   onFocus={() => setFocusedField('email')}
                   onBlur={() => setFocusedField(null)}
                   placeholder="your@example.com"
-                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-emerald-500 focus:bg-white focus:shadow-lg focus:shadow-emerald-500/10'
+                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-blue-500 focus:bg-white focus:shadow-lg focus:shadow-blue-500/10'
                   required
                 />
               </div>
@@ -98,7 +100,7 @@ const RegisterPage = () => {
             <div className='space-y-2'>
               <label className='block text-xs font-semibold text-slate-700 uppercase tracking-wide'>Password</label>
               <div className='relative group'>
-                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'password' ? 'text-emerald-500' : 'text-slate-400'}`}>
+                <div className={`absolute inset-y-0 left-0 flex items-center pl-4 pointer-events-none transition-colors duration-200 ${focusedField === 'password' ? 'text-blue-500' : 'text-slate-400'}`}>
                   <Lock className='w-5 h-5' strokeWidth={2} />
                 </div>
                 <input
@@ -108,7 +110,7 @@ const RegisterPage = () => {
                   onFocus={() => setFocusedField('password')}
                   onBlur={() => setFocusedField(null)}
                   placeholder="********"
-                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-emerald-500 focus:bg-white focus:shadow-lg focus:shadow-emerald-500/10'
+                  className='w-full h-12 pl-12 pr-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-blue-500 focus:bg-white focus:shadow-lg focus:shadow-blue-500/10'
                   required
                 />
               </div>
@@ -125,7 +127,7 @@ const RegisterPage = () => {
             <button
               onClick={handleSubmit}
               disabled={loading}
-              className='group relative w-full h-12 bg-linear-to-r from-emerald-500 to-teal-500 hover:to-teal-600 active:scale-[0.98] text-white text-sm font-semibold rounded-xl transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-emerald-500/20 disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100 shadow-lg shadow-emerald-500/25 overflow-hidden'
+              className='group relative w-full h-12 bg-linear-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 active:scale-[0.98] text-white text-sm font-semibold rounded-xl transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-blue-500/20 disabled:opacity-50 disabled:cursor-not-allowed disabled:active:scale-100 shadow-lg shadow-blue-500/25 overflow-hidden'
             >
               <span className='relative z-10 flex items-center justify-center gap-2'>
                 {loading ? (
@@ -148,7 +150,7 @@ const RegisterPage = () => {
           <div className='mt-8 pt-6 border-t border-slate-200/60'>
             <p className='text-center text-sm text-slate-600'>
               Already have an account?{' '}
-              <Link to="/login" className='font-semibold text-emerald-600 hover:text-emerald-700 transition-colors duration-200'>Sign in</Link>
+              <Link to="/login" className='font-semibold text-blue-600 hover:text-blue-700 transition-colors duration-200'>Sign in</Link>
             </p>
           </div>
         </div>

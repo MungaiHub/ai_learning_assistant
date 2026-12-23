@@ -12,7 +12,7 @@ const EmptyState = ({ onActionClick, title, description, buttonText }) => {
         <button
           type="button"
           onClick={onActionClick}
-          className="group relative inline-flex items-center gap-2 px-6 h-11 bg-linear-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-emerald-500/25 active:scale-95 focus:outline-none focus:ring-4 focus:ring-emerald-500/20 overflow-hidden"
+          className="group relative inline-flex items-center gap-2 px-6 h-11 bg-linear-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-blue-500/25 active:scale-95 focus:outline-none focus:ring-4 focus:ring-blue-500/20 overflow-hidden"
         >
           <span className="relative z-10 flex items-center gap-2">
             <Plus className="w-4 h-4" strokeWidth={2.5} />

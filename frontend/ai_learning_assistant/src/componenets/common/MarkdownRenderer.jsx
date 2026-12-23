@@ -14,7 +14,7 @@ const MarkdownRenderer = ({ content }) => {
           h3: ({ node: _node, ...props }) => <h3 className="text-md font-bold mt-3 mb-2" {...props} />,
           h4: ({ node: _node, ...props }) => <h4 className="text-sm font-bold mt-3 mb-1" {...props} />,
           p: ({ node: _node, ...props }) => <p className="mb-2 leading-relaxed" {...props} />,
-          a: ({ node: _node, ...props }) => <a className="text-[#00d492] hover:underline" {...props} />,
+          a: ({ node: _node, ...props }) => <a className="text-blue-600 hover:underline" {...props} />,
           ul: ({ node: _node, ...props }) => <ul className="list-disc list-inside mb-2 ml-4" {...props} />,
           ol: ({ node: _node, ...props }) => <ol className="list-decimal list-inside mb-2 ml-4" {...props} />,
           li: ({ node: _node, ...props }) => <li className="mb-1" {...props} />,

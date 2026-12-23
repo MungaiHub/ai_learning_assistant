@@ -71,7 +71,7 @@ const QuizResultPage = () => {
       <div className="mb-6">
         <Link
           to={`/documents/${quiz.document?._id}`}
-          className="group inline-flex items-center gap-2 text-sm font-medium text-slate-600 hover:text-emerald-600 transition-colors duration-200"
+          className="group inline-flex items-center gap-2 text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors duration-200"
         >
           <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform duration-200" strokeWidth={2} />
           Back to Document
@@ -85,8 +85,8 @@ const QuizResultPage = () => {
       {/* Score card */}
       <div className="bg-white/80 backdrop-blur-xl border-2 border-slate-200 rounded-2xl shadow-xl shadow-slate-200/50 p-8 mb-8">
         <div className="text-center space-y-6">
-          <div className="inline-flex items-center justify-center w-15 h-15 rounded-2xl bg-linear-to-br from-emerald-100 shadow-lg shadow-emerald-500/25">
-            <Trophy className="w-7 h-7 text-emerald-500" strokeWidth={2} />
+          <div className="inline-flex items-center justify-center w-15 h-15 rounded-2xl bg-linear-to-br from-blue-100 shadow-lg shadow-blue-500/25">
+            <Trophy className="w-7 h-7 text-blue-500" strokeWidth={2} />
           </div>
 
           <div>
@@ -199,7 +199,7 @@ const QuizResultPage = () => {
                         </span>
                         <div className="flex items-center gap-2">
                           {isCorrectOption && (
-                            <span className="inline-flex items-center gap-1 px-2 py-1nbg-emerald-100 border border-emerald-300 rounded-lg text-xs font-semibold text-emerald-700">
+                            <span className="inline-flex items-center gap-1 px-2 py-1 bg-emerald-100 border border-emerald-300 rounded-lg text-xs font-semibold text-emerald-700">
                               <CheckCircle2 className="w-3 h-3" strokeWidth={2.5} />
                               Correct
                             </span>
@@ -228,7 +228,7 @@ const QuizResultPage = () => {
                       <p className="text-xs font-semibold text-slate-600 uppercase tracking-wide mb-1">
                         Explanation
                       </p>
-                      <p className="text-sm text-slate-700 leaing-relaxed">
+                      <p className="text-sm text-slate-700 leading-relaxed">
                         {result.explanation}
                       </p>
                     </div>
@@ -245,9 +245,9 @@ const QuizResultPage = () => {
         <Link
           to={`/documents/${quiz.document?._id}`}
          >
-          <button className="group relative px-8 bg-linear-to-r from-emeral-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-emerald-500/25 active:scale-95 overflow-hidden">
+          <button className="group relative px-8 bg-linear-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-blue-500/25 active:scale-95 overflow-hidden">
             <span className="relative z-10 flex items-center gap-2">
-              <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform dduration-200" strokeWidth={2} />
+              <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform duration-200" strokeWidth={2} />
               Return to Document
             </span>
             <div className='absolute inset-0 bg-linear-to-r from-white/0  via-white/20 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-700'/>

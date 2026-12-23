@@ -12,16 +12,16 @@ const Tabs = ({ tabs, activeTab, setActiveTab }) => {
                 key={tabId}
                 type="button"
                 className={`relative pb-4 px-2 md:px-6 text-sm font-semibold transition-all duration-200 ${
-                  isActive ? 'text-emerald-600' : 'text-slate-600 hover:text-slate-900'
+                  isActive ? 'text-blue-600' : 'text-slate-600 hover:text-slate-900'
                 }`}
                 onClick={() => setActiveTab(tabId)}
               >
                 <span className="relative z-10">{tab.label ?? tab.name}</span>
                 {isActive && (
-                  <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-linear-to-r from-emerald-500 to-teal-500 rounded-full shadow-lg shadow-emerald-500/25" />
+                  <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-linear-to-r from-blue-500 to-blue-600 rounded-full shadow-lg shadow-blue-500/25" />
                 )}
                 {isActive && (
-                  <div className="absolute inset-0 bg-linear-to-b from-emerald-50/50 to-transparent rounded-t-xl -z-10" />
+                  <div className="absolute inset-0 bg-linear-to-b from-blue-50/50 to-transparent rounded-t-xl -z-10" />
                 )}
               </button>
             );

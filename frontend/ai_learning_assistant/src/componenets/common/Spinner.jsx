@@ -4,7 +4,7 @@ const Spinner = () => {
   return (
 <div className="flex items-center justify-center p-8">
     <svg
-    className="animate-spin h-6 w-6 text-emerald-500"
+    className="animate-spin h-6 w-6 text-blue-500"
     xmlns='http://www.w3.org/200/svg'
     fill='none'
     viewBox='0 0 24 24'

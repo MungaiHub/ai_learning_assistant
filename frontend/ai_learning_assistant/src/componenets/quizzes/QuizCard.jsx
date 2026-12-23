@@ -7,7 +7,7 @@ const QuizCard = ({ quiz, onDelete }) => {
   const questionCount = quiz.questions?.length ?? 0;
 
   return (
-    <div className="group relative bg-white/80 backdrop-blur-xl border-2 border-slate-200 hover:border-emerald-300 rounded-2xl p-4 transition-all duration-200 hover:shadow-lg hover:shadow-emerald-500/10 flex flex-col justify-between">
+    <div className="group relative bg-white/80 backdrop-blur-xl border-2 border-slate-200 hover:border-blue-300 rounded-2xl p-4 transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/10 flex flex-col justify-between">
       <button
         type="button"
         aria-label="Delete quiz"
@@ -23,9 +23,9 @@ const QuizCard = ({ quiz, onDelete }) => {
       <div className="space-y-4">
         {/* Status badge */}
         <div className="inline-flex items-center gap-1.5 py-1 rounded-lg text-xs font-semibold">
-          <div className="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-1">
-            <Award className="w-3.5 h-3.5 text-emerald-600" strokeWidth={2} />
-            <span className="text-emerald-700">{quiz?.score ?? 0}</span>
+          <div className="flex items-center gap-1.5 bg-blue-50 border border-blue-200 rounded-lg px-3 py-1">
+            <Award className="w-3.5 h-3.5 text-blue-600" strokeWidth={2} />
+            <span className="text-blue-700">{quiz?.score ?? 0}</span>
           </div>
         </div>
 
@@ -64,7 +64,7 @@ const QuizCard = ({ quiz, onDelete }) => {
           <Link to={`/quizzes/${quizId}`}>
             <button
               type="button"
-              className="group/btn relative w-full h-11 bg-linear-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-emerald-500/25 active:scale-95 overflow-hidden"
+              className="group/btn relative w-full h-11 bg-linear-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-semibold text-sm rounded-xl transition-all duration-200 shadow-lg shadow-blue-500/25 active:scale-95 overflow-hidden"
             >
               <span className="relative z-10 flex items-center justify-center gap-2">
                 <Play className="w-4 h-4" strokeWidth={2} />

@@ -67,8 +67,8 @@ const DashboardPage = () => {
       label: 'Total Quizzes',
       value: dashboardData.overview.totalQuizzes,
       icon: BrainCircuit,
-      gradient: 'from-emerald-400 to-teal-500',
-      shadowColor: 'shadow-emerald-500/25',
+      gradient: 'from-blue-400 to-blue-600',
+      shadowColor: 'shadow-blue-500/25',
     },
   ];
 
@@ -145,7 +145,7 @@ const DashboardPage = () => {
                         className={`w-2 h-2 rounded-full ${
                           activity.type === 'document'
                             ? 'bg-linear-to-r from-blue-400 to-cyan-400'
-                            : 'bg-linear-to-r from-emerald-400 to-teal-500'
+                            : 'bg-linear-to-r from-blue-400 to-blue-600'
                         }`}
                       />
                       <p className="text-sm font-medium text-slate-900">
@@ -165,7 +165,7 @@ const DashboardPage = () => {
                   {activity.link && (
                     <Link
                       to={activity.link}
-                      className="ml-4 px-4 py-2 text-xs font-semibold text-emerald-600 hover:text-emerald-700 hover:bg-emerald-50 rounded-lg transition-all duration-200 whitespace-nowrap"
+                      className="ml-4 px-4 py-2 text-xs font-semibold text-blue-600 hover:text-blue-700 hover:bg-blue-50 rounded-lg transition-all duration-200 whitespace-nowrap"
                     >
                       View
                     </Link>

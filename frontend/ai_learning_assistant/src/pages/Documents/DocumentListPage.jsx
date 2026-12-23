@@ -189,7 +189,7 @@ const DocumentListPage = () => {
                   value={uploadTitle}
                   onChange={(e) => setUploadTitle(e.target.value)}
                   placeholder="e.g., React Interview Prep"
-                  className="w-full h-12 px-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-emerald-500 focus:bg-white focus:shadow-lg focus:shadow-emerald-500/10"
+                  className="w-full h-12 px-4 border-2 border-slate-200 rounded-xl bg-slate-50/50 text-slate-900 placeholder-slate-400 text-sm font-medium transition-all duration-200 focus:outline-none focus:border-blue-500 focus:bg-white focus:shadow-lg focus:shadow-blue-500/10"
                   required
                 />
               </div>
@@ -198,7 +198,7 @@ const DocumentListPage = () => {
                 <label className="block text-xs font-semibold text-slate-700 uppercase tracking-wide">
                   Select PDF File
                 </label>
-                <div className="relative border-2 border-dashed border-slate-300 rounded-xl bg-slate-50/50 hover:border-emerald-400 hover:bg-emerald-50/30 transition-all duration-200">
+                <div className="relative border-2 border-dashed border-slate-300 rounded-xl bg-slate-50/50 hover:border-blue-400 hover:bg-blue-50/30 transition-all duration-200">
                   <input
                     id="file-upload"
                     type="file"
@@ -208,15 +208,15 @@ const DocumentListPage = () => {
                     required
                   />
                   <div className="flex flex-col items-center justify-center py-10 px-6">
-                    <div className="w-14 h-14 rounded-xl bg-linear-to-r from-emerald-100 to-teal-100 flex items-center justify-center mb-4">
-                      <Upload className="w-7 h-7 text-emerald-600" strokeWidth={2} />
+                    <div className="w-14 h-14 rounded-xl bg-linear-to-r from-blue-100 to-blue-200 flex items-center justify-center mb-4">
+                      <Upload className="w-7 h-7 text-blue-600" strokeWidth={2} />
                     </div>
                     <p className="text-sm font-medium text-slate-700 mb-1">
                       {uploadFile ? (
-                        <span className="text-emerald-600">{uploadFile.name}</span>
+                        <span className="text-blue-600">{uploadFile.name}</span>
                       ) : (
                         <>
-                          <span className="text-emerald-600">Click to upload</span> or drag and drop
+                          <span className="text-blue-600">Click to upload</span> or drag and drop
                         </>
                       )}
                     </p>
